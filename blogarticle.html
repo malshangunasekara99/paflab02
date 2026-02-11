@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Getting Started with Web Development - TechBlog</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Georgia, 'Times New Roman', serif;
+            line-height: 1.8;
+            color: #333;
+            background: #f8f9fa;
+        }
+        
+        header {
+            background: white;
+            border-bottom: 3px solid #007bff;
+            padding: 1.5rem 0;
+        }
+        
+        .site-title {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        .site-title h1 {
+            color: #007bff;
+            font-size: 2rem;
+        }
+        
+        .site-title p {
+            color: #6c757d;
+            font-size: 0.9rem;
+            font-family: Arial, sans-serif;
+        }
+        
+        article {
+            max-width: 800px;
+            margin: 3rem auto;
+            background: white;
+            padding: 3rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .article-header {
+            border-bottom: 1px solid #dee2e6;
+            padding-bottom: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .article-title {
+            font-size: 2.5rem;
+            color: #212529;
+            margin-bottom: 1rem;
+            line-height: 1.3;
+        }
+        
+        .article-meta {
+            font-family: Arial, sans-serif;
+            font-size: 0.9rem;
+            color: #6c757d;
+        }
+        
+        .article-meta span {
+            margin-right: 1.5rem;
+        }
+        
+        .article-content h2 {
+            color: #212529;
+            margin: 2rem 0 1rem;
+            font-size: 1.8rem;
+        }
+        
+        .article-content p {
+            margin-bottom: 1.5rem;
+            text-align: justify;
+        }
+        
+        .article-content code {
+            background: #f1f3f5;
+            padding: 0.2rem 0.4rem;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+            color: #e83e8c;
+        }
+        
+        .code-block {
+            background: #212529;
+            color: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 5px;
+            overflow-x: auto;
+            margin: 1.5rem 0;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+        }
+        
+        .highlight {
+            background: #fff3cd;
+            padding: 1.5rem;
+            border-left: 4px solid #ffc107;
+            margin: 2rem 0;
+        }
+        
+        .tags {
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid #dee2e6;
+        }
+        
+        .tag {
+            display: inline-block;
+            background: #e9ecef;
+            padding: 0.3rem 0.8rem;
+            margin-right: 0.5rem;
+            border-radius: 15px;
+            font-size: 0.85rem;
+            font-family: Arial, sans-serif;
+            color: #495057;
+        }
+        
+        .author-box {
+            background: #f8f9fa;
+            padding: 2rem;
+            margin-top: 3rem;
+            border-radius: 5px;
+        }
+        
+        .author-box h3 {
+            margin-bottom: 0.5rem;
+            color: #007bff;
+        }
+        
+        .author-box p {
+            font-family: Arial, sans-serif;
+            font-size: 0.95rem;
+            margin: 0;
+        }
+        
+        footer {
+            background: #212529;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="site-title">
+            <h1>TechBlog</h1>
+            <p>Insights and tutorials for modern developers</p>
+        </div>
+    </header>
+    
+    <article>
+        <div class="article-header">
+            <h1 class="article-title">Getting Started with Web Development in 2026</h1>
+            <div class="article-meta">
+                <span>📅 February 1, 2026</span>
+                <span>👤 By Alex Johnson</span>
+                <span>⏱️ 8 min read</span>
+            </div>
+        </div>
+        
+        <div class="article-content">
+            <p>
+                Web development has evolved tremendously over the past few years, and if you're just starting out, 
+                it can feel overwhelming. Don't worry—this guide will help you understand the fundamentals and 
+                give you a clear path forward.
+            </p>
+            
+            <h2>Understanding the Basics</h2>
+            
+            <p>
+                Every website you visit is built using three core technologies: HTML (HyperText Markup Language) 
+                provides the structure, CSS (Cascading Style Sheets) handles the styling and layout, and JavaScript 
+                adds interactivity and dynamic behavior. Think of HTML as the skeleton, CSS as the skin and clothes, 
+                and JavaScript as the muscles that make everything move.
+            </p>
+            
+            <div class="highlight">
+                <strong>Pro Tip:</strong> Don't try to learn everything at once. Master HTML and CSS first before 
+                diving into JavaScript. Building a solid foundation will make everything else much easier.
+            </div>
+            
+            <h2>Your First HTML Page</h2>
+            
+            <p>
+                Let's create a simple HTML page. Open your favorite text editor and create a file called 
+                <code>index.html</code>. Here's what a basic HTML structure looks like:
+            </p>
+            
+            <div class="code-block">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;My First Page&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Hello, World!&lt;/h1&gt;
+    &lt;p&gt;This is my first web page.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+            </div>
+            
+            <p>
+                Save this file and open it in your web browser. Congratulations—you've just created your first 
+                web page! It might not look like much yet, but you've taken the first step into web development.
+            </p>
+            
+            <h2>Adding Style with CSS</h2>
+            
+            <p>
+                Now let's make it look better. You can add CSS directly in your HTML file or in a separate stylesheet. 
+                For now, we'll add it directly using a <code>&lt;style&gt;</code> tag in the <code>&lt;head&gt;</code> 
+                section. CSS allows you to control colors, fonts, spacing, and layout—essentially everything about 
+                how your page looks.
+            </p>
+            
+            <h2>What's Next?</h2>
+            
+            <p>
+                Once you're comfortable with HTML and CSS, it's time to explore JavaScript. JavaScript is what 
+                makes websites interactive—things like image sliders, form validation, and dynamic content updates 
+                all use JavaScript. After that, you might want to explore modern frameworks like React or Vue, 
+                which make building complex applications much easier.
+            </p>
+            
+            <p>
+                Remember, everyone starts as a beginner. The key is consistency—spend a little time coding every 
+                day, build small projects, and don't be afraid to make mistakes. That's how you learn.
+            </p>
+            
+            <div class="tags">
+                <span class="tag">Web Development</span>
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">Beginners</span>
+                <span class="tag">Tutorial</span>
+            </div>
+            
+            <div class="author-box">
+                <h3>About the Author</h3>
+                <p>
+                    Alex Johnson is a full-stack developer with 10 years of experience building web applications. 
+                    He's passionate about teaching others and making web development accessible to everyone.
+                </p>
+            </div>
+        </div>
+    </article>
+    
+    <footer>
+        <p>&copy; 2026 TechBlog. All rights reserved.</p>
+    </footer>
+</body>
+</html>
